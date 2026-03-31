@@ -1,0 +1,6 @@
+strategie,nb_threads,migration,temps_ms
+cyclique_element,1,avec_migration,5367.20
+cyclique_element,1,sans_migration,7450.76
+cyclique_element,2,avec_migration,3542.00
+cyclique_element,2,sans_migration,1112.02
+cyclique_element,4,avec_migration,3266.94

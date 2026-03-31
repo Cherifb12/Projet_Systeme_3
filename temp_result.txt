@@ -1,0 +1,15 @@
+Début des mesures avec 4 threads, stratégie Cyclique par élément, sans migration
+Thread 2 exécuté sur le CPU 2
+Thread 3 exécuté sur le CPU 3
+Thread 0 exécuté sur le CPU 0
+Thread 1 exécuté sur le CPU 1
+Mesure 1: 14767.53 ms
+Thread 0 exécuté sur le CPU 0
+Thread 2 exécuté sur le CPU 2
+Thread 1 exécuté sur le CPU 1
+Thread 3 exécuté sur le CPU 3
+Mesure 2: 1986.56 ms
+Thread 0 exécuté sur le CPU 0
+Thread 1 exécuté sur le CPU 1
+Thread 2 exécuté sur le CPU 2
+Thread 3 exécuté sur le CPU 3
